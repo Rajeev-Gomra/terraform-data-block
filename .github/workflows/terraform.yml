@@ -34,12 +34,12 @@ jobs:
 
       # Runs a set of commands using the runners shell
       - name: Terraform fmt
-        run: terrafrom fmt -recusive
+        run: terraform fmt -recursive
 
       # Runs a set of commands using the runners shell
       - name: Terraform validate
-        run: terrafrom validate
+        run: terraform validate
         
       # Runs a set of commands using the runners shell
       - name: Terraform plan
-        run: terrafrom plan -out tfplan          
+        run: terraform plan -out tfplan          
